@@ -1,0 +1,6 @@
+numpy
+tk
+pyaudio
+wave
+cryptography
+scipy
